@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+.build/
+
+# Swift Package Manager
+.swiftpm/
+
+# Xcode user data
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# IDE
+.vscode/
+
+# Build artifacts
+build/
